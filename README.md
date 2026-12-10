@@ -65,7 +65,7 @@
         </td>
       <td align="center" width="140" style="padding: 15px;">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" style="filter: invert(1);"/><br/>
-        <h3><b style="color:#00D9FF">500+</b></h3>
+        <h3><b style="color:#00D9FF">100+</b></h3>
         <sub>Code Commits</sub>
         </td>
       <td align="center" width="140" style="padding: 15px;">
